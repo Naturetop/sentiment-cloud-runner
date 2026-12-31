@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T11:04:45.902Z",
-  "lastDiscoverAt": "2026-12-17T11:04:45.902Z",
-  "source": "第三方公开数据接口（DataXAPI）· 抖音视频搜索，取数时间 2026-12-17 19:04:45 +08:00",
-  "note": "本名单由关键词搜索自动产出并跨轮合并，仅供候选，不代表粉丝量排名。必须人工复核：剔除带货/娱乐/非财经账号，确认内容确与 A 股相关，再投入使用。followers_hint 为搜索返回值，正式排序以 users.get 为准。 本轮因候选池上限裁剪 31 位（按搜索返回的粉丝参考值降序保留）。",
+  "generatedAt": "2026-12-31T17:59:26.237Z",
+  "lastDiscoverAt": "2026-12-31T17:59:26.237Z",
+  "source": "第三方公开数据接口（DataXAPI）· 抖音视频搜索，取数时间 2027-01-01 01:59:26 +08:00",
+  "note": "本名单由关键词搜索自动产出并跨轮合并，仅供候选，不代表粉丝量排名。必须人工复核：剔除带货/娱乐/非财经账号，确认内容确与 A 股相关，再投入使用。followers_hint 为搜索返回值，正式排序以 users.get 为准。 本轮因候选池上限裁剪 23 位（按搜索返回的粉丝参考值降序保留）。",
   "keywords": [
     "A股复盘",
     "财经",
@@ -22,8 +22,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=财经",
       "addedAt": "2026-12-17",
-      "followers": 12753662,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 13004006,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -33,8 +33,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=财经",
       "addedAt": "2026-12-17",
-      "followers": 8687753,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 8747010,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -44,8 +44,19 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=财经",
       "addedAt": "2026-12-02",
-      "followers": 8850701,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 8838177,
+      "followers_at": "2026-12-31T17:59:07.076Z",
+      "followers_source": "users.get"
+    },
+    {
+      "id": "MS4wLjABAAAAUo0wTI_XwRyUjknEaKNgkQRKC61d3Z6Brv1HcS0u0o8QBR5CrYgq9PRGrHc-feqm",
+      "name": "张文",
+      "followers_hint": 4747850,
+      "tag": "财经候选",
+      "source": "douyin.videos.search 关键词=股评",
+      "addedAt": "2027-01-01",
+      "followers": 2645268,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -55,8 +66,19 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=A股复盘",
       "addedAt": "2026-12-17",
-      "followers": 2644425,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 2650104,
+      "followers_at": "2026-12-31T17:59:07.076Z",
+      "followers_source": "users.get"
+    },
+    {
+      "id": "MS4wLjABAAAACs5lHOAeH4nlG_9FDB6lHDYAPGP_EIpqWEYL-74UssM",
+      "name": "郎咸平来了",
+      "followers_hint": 3671743,
+      "tag": "财经候选",
+      "source": "douyin.videos.search 关键词=财经",
+      "addedAt": "2027-01-01",
+      "followers": 3671744,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -66,8 +88,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=财经",
       "addedAt": "2026-12-02",
-      "followers": 3421024,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 3453505,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -77,8 +99,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=A股复盘",
       "addedAt": "2026-12-02",
-      "followers": 2802224,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 2855906,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -88,8 +110,19 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=大盘分析",
       "addedAt": "2026-12-02",
-      "followers": 421761,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 423505,
+      "followers_at": "2026-12-31T17:59:07.076Z",
+      "followers_source": "users.get"
+    },
+    {
+      "id": "MS4wLjABAAAAveTLG6WvzUbGCYd2haTS1HcEJ6vkU0y7xcJUz1FfunU",
+      "name": "许琼娜",
+      "followers_hint": 1939179,
+      "tag": "财经候选",
+      "source": "douyin.videos.search 关键词=财经",
+      "addedAt": "2027-01-01",
+      "followers": 1704944,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -99,8 +132,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=大盘分析",
       "addedAt": "2026-11-18",
-      "followers": 1684121,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 1675578,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -110,8 +143,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=财经",
       "addedAt": "2026-12-02",
-      "followers": 1472140,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 1478656,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -121,8 +154,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=A股复盘",
       "addedAt": "2026-12-02",
-      "followers": 1498290,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 1506880,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -132,8 +165,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=股票",
       "addedAt": "2026-12-02",
-      "followers": 1345568,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 1319631,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -143,8 +176,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=财经",
       "addedAt": "2026-11-18",
-      "followers": 567820,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 568971,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -154,8 +187,30 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=财经",
       "addedAt": "2026-11-18",
-      "followers": 911429,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 910144,
+      "followers_at": "2026-12-31T17:59:07.076Z",
+      "followers_source": "users.get"
+    },
+    {
+      "id": "MS4wLjABAAAAjXOPbQ9rMuyhIqCN792is0SO169FST8uT-so3DgYdq1lpmQ6Y_dzc44Sbev5_42U",
+      "name": "云上每日财经",
+      "followers_hint": 1020473,
+      "tag": "财经候选",
+      "source": "douyin.videos.search 关键词=财经",
+      "addedAt": "2027-01-01",
+      "followers": 875121,
+      "followers_at": "2026-12-31T17:59:07.076Z",
+      "followers_source": "users.get"
+    },
+    {
+      "id": "MS4wLjABAAAAV65KFCjTGUwa7cO-VxS78PYqdztt5wXR7kN2Ry2Y7wM",
+      "name": "财精说",
+      "followers_hint": 942455,
+      "tag": "财经候选",
+      "source": "douyin.videos.search 关键词=A股",
+      "addedAt": "2027-01-01",
+      "followers": 831308,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -165,8 +220,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=大盘分析",
       "addedAt": "2026-11-18",
-      "followers": 854801,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 850924,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -176,8 +231,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=股市复盘",
       "addedAt": "2026-12-02",
-      "followers": 844882,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 838707,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -187,8 +242,19 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=股票",
       "addedAt": "2026-11-18",
-      "followers": 672377,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 672109,
+      "followers_at": "2026-12-31T17:59:07.076Z",
+      "followers_source": "users.get"
+    },
+    {
+      "id": "MS4wLjABAAAApdql_In6mY-UvG0nEU6wqQo5GyYeIKTDHZr-MDWiK-lCV7Rpk_YvW_DnPwVRL2KS",
+      "name": "全职股民小海",
+      "followers_hint": 776087,
+      "tag": "财经候选",
+      "source": "douyin.videos.search 关键词=大盘分析",
+      "addedAt": "2027-01-01",
+      "followers": 776089,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -198,8 +264,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=大盘分析",
       "addedAt": "2026-12-17",
-      "followers": 686883,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 694291,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -209,8 +275,19 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=财经",
       "addedAt": "2026-12-02",
-      "followers": 602033,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 600956,
+      "followers_at": "2026-12-31T17:59:07.076Z",
+      "followers_source": "users.get"
+    },
+    {
+      "id": "MS4wLjABAAAAZzocD3WhgrNg5dKmRKSWm-a0tx-Ldeb8MFdqyQSyiHo",
+      "name": "春春不爱空仓",
+      "followers_hint": 581985,
+      "tag": "财经候选",
+      "source": "douyin.videos.search 关键词=A股复盘",
+      "addedAt": "2027-01-01",
+      "followers": 530671,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -220,8 +297,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=大盘分析",
       "addedAt": "2026-12-17",
-      "followers": 259600,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 269721,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -231,8 +308,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=A股",
       "addedAt": "2026-12-02",
-      "followers": 592872,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 600148,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -242,8 +319,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=股市复盘",
       "addedAt": "2026-12-02",
-      "followers": 535350,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 539496,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -253,8 +330,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=大盘分析",
       "addedAt": "2026-11-18",
-      "followers": 638813,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 639558,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     },
     {
@@ -264,85 +341,8 @@
       "tag": "财经候选",
       "source": "douyin.videos.search 关键词=A股复盘",
       "addedAt": "2026-11-18",
-      "followers": 524407,
-      "followers_at": "2026-12-17T11:04:24.208Z",
-      "followers_source": "users.get"
-    },
-    {
-      "id": "MS4wLjABAAAAHSTxl0biKrX-e9wIv8SNthYws4EmQLeVEkhRrDlLi_Y",
-      "name": "菲儿说财经",
-      "followers_hint": 500044,
-      "tag": "财经候选",
-      "source": "douyin.videos.search 关键词=A股复盘",
-      "addedAt": "2026-12-02",
-      "followers": 457285,
-      "followers_at": "2026-12-17T11:04:24.208Z",
-      "followers_source": "users.get"
-    },
-    {
-      "id": "MS4wLjABAAAA0MC7nv_dbXaOl00izEy7MUrQ-hXWAx5op3voza8saaw",
-      "name": "韭菜夏姐",
-      "followers_hint": 471971,
-      "tag": "财经候选",
-      "source": "douyin.videos.search 关键词=股票",
-      "addedAt": "2026-12-02",
-      "followers": 471393,
-      "followers_at": "2026-12-17T11:04:24.208Z",
-      "followers_source": "users.get"
-    },
-    {
-      "id": "MS4wLjABAAAAGQC_YRwWGxi1VTUa-RuFvBf4iGRDVkq8Yyn3c0_9brc",
-      "name": "瑞涛观点",
-      "followers_hint": 415662,
-      "tag": "财经候选",
-      "source": "douyin.videos.search 关键词=财经",
-      "addedAt": "2026-12-02",
-      "followers": 429247,
-      "followers_at": "2026-12-17T11:04:24.208Z",
-      "followers_source": "users.get"
-    },
-    {
-      "id": "MS4wLjABAAAALKDZ0sNvCmEkyaRYdp9FblGdJmcpfsT1XUN2mpfbNx_x3WhGAkZ0u6VyzdEH0eab",
-      "name": "王死有钱",
-      "followers_hint": 414322,
-      "tag": "财经候选",
-      "source": "douyin.videos.search 关键词=A股复盘",
-      "addedAt": "2026-12-02",
-      "followers": 419602,
-      "followers_at": "2026-12-17T11:04:24.208Z",
-      "followers_source": "users.get"
-    },
-    {
-      "id": "MS4wLjABAAAAgfN0wz-zr_j8R2XQK2_y3UJb1BozE402qbv2060RXZ4",
-      "name": "上海炒家",
-      "followers_hint": 406405,
-      "tag": "财经候选",
-      "source": "douyin.videos.search 关键词=大盘分析",
-      "addedAt": "2026-12-17",
-      "followers": 406406,
-      "followers_at": "2026-12-17T11:04:24.208Z",
-      "followers_source": "users.get"
-    },
-    {
-      "id": "MS4wLjABAAAAs0XdkuVfyYr4AtdAgKbl5o0z79C0VUv4-wHo2rG0qAg",
-      "name": "知行合一",
-      "followers_hint": 373265,
-      "tag": "财经候选",
-      "source": "douyin.videos.search 关键词=股票",
-      "addedAt": "2026-12-17",
-      "followers": 373277,
-      "followers_at": "2026-12-17T11:04:24.208Z",
-      "followers_source": "users.get"
-    },
-    {
-      "id": "MS4wLjABAAAAhjdvAksEJhJrKFRlVkedOG8KzS6EL68Wfe8qB_hwfiQZipd9SAowUpK1q5vAj4yW",
-      "name": "小金",
-      "followers_hint": 294657,
-      "tag": "财经候选",
-      "source": "douyin.videos.search 关键词=大盘分析",
-      "addedAt": "2026-11-18",
-      "followers": 326942,
-      "followers_at": "2026-12-17T11:04:24.208Z",
+      "followers": 526341,
+      "followers_at": "2026-12-31T17:59:07.076Z",
       "followers_source": "users.get"
     }
   ]
